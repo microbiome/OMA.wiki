@@ -3,6 +3,8 @@
 Welcome to the OMA wiki!
 
 
+
+
 ## Support for external packages
 
 Several external packages could incorporate `TreeSE` support. Ideally, the support is included in the external packages (by original authors, or through PRs) but in some cases we could add independent support wrappers in miaverse although this is less ideal from the maintenance perspective.
@@ -13,6 +15,16 @@ Some central resources to be linked with miaverse (feel free to add more):
 - [qiitr](https://github.com/yutannihilation/qiitr/issues); data retrieval and analysis from QIITA
 - [phylofactor](https://github.com/reptalex/phylofactor); phylogenetic factorization based on phILR
 
+## Additional documentation
+
+- Walkthrough to TreeSE from microbiome perspective? First review resources in other sources, including SE, TreeSE, SCE, OSCA, scater, seurat etc.
+- Cross-sectional
+- Case-control
+- Intervention
+- Individual
+- Longitudinal  
+- Spatial 
+- Prospective 
 
 ## Additional functionality
 
@@ -21,5 +33,6 @@ Some central resources to be linked with miaverse (feel free to add more):
 
 ## Statistics examples
 
+- Enhanced probabilistic workflows
 - Multiple testing correction (vs. hierarchical probabilistic testing)
 
