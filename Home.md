@@ -25,6 +25,16 @@ Some central resources to be linked with miaverse (feel free to add more):
 - Longitudinal  
 - Spatial 
 - Prospective 
+- Multi-assay association & integration
+- Forensics / source tracking
+- Rank abundance curve
+- Forest plots
+- Table examples
+
+## Interactivity
+
+- Interactive tables
+- 3D visualizations
 
 ## Additional functionality
 
@@ -33,6 +43,7 @@ Some central resources to be linked with miaverse (feel free to add more):
 
 ## Statistics examples
 
+- Probabilistic PCA 
 - Enhanced probabilistic workflows
 - Multiple testing correction (vs. hierarchical probabilistic testing)
 
