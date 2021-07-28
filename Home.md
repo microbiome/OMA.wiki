@@ -34,6 +34,7 @@ Some central resources to be linked with miaverse (feel free to add more):
 - Rank abundance curve
 - Forest plots
 - Table examples
+- Networks
 
 ## Interactivity
 
@@ -51,3 +52,7 @@ Some central resources to be linked with miaverse (feel free to add more):
 - Enhanced probabilistic workflows
 - Multiple testing correction (vs. hierarchical probabilistic testing)
 
+## Misc
+
+- Horseshoe effects
+- Visualization artefacts (enterotype w/o colors; forced clustering; biased groups etc.) for educational purposes
