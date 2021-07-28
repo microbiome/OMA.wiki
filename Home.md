@@ -15,6 +15,10 @@ Some central resources to be linked with miaverse (feel free to add more):
 - [qiitr](https://github.com/yutannihilation/qiitr/issues); data retrieval and analysis from QIITA
 - [phylofactor](https://github.com/reptalex/phylofactor); phylogenetic factorization based on phILR
 
+## Benchmarking
+
+- Speed comparisons between TreeSE & phyloseq
+
 ## Additional documentation
 
 - Walkthrough to TreeSE from microbiome perspective? First review resources in other sources, including SE, TreeSE, SCE, OSCA, scater, seurat etc.
