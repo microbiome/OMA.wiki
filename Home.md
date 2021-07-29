@@ -54,5 +54,6 @@ Some central resources to be linked with miaverse (feel free to add more):
 
 ## Misc
 
+- Density plot
 - Horseshoe effects
 - Visualization artefacts (enterotype w/o colors; forced clustering; biased groups etc.) for educational purposes
