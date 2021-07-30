@@ -35,6 +35,7 @@ Some central resources to be linked with miaverse (feel free to add more):
 - Forest plots
 - Table examples
 - Networks
+- Tipping elements & bimodality
 
 ## Interactivity
 
