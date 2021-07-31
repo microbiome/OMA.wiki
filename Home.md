@@ -26,7 +26,7 @@ Some central resources to be linked with miaverse (feel free to add more):
 - Case-control
 - Intervention
 - Individual
-- Longitudinal  
+- Longitudinal time series analysis & simulation (seqtime integration)? 
 - Spatial 
 - Prospective 
 - Multi-assay association & integration
