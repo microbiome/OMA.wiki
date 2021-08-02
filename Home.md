@@ -6,6 +6,7 @@ Welcome to the OMA wiki!
 
 - Walkthrough to TreeSE from microbiome perspective? First review resources in other sources, including SE, TreeSE, SCE, OSCA, scater, seurat etc.
 - Rank abundance curve
+- Biclustering
 - Forest plot 
 - Table examples
 - Tipping elements & bimodality
