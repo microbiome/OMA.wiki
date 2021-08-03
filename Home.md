@@ -18,7 +18,7 @@ Welcome to the OMA wiki!
 - Spatial 
 - Prospective 
 - Multi-assay association & integration
-- Forensics / source tracking
+- Forensics / source tracking [ref1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3791591/); [ref2](https://peerj.com/articles/8783/)
 - Networks
 
 ## Interactivity
