@@ -2,55 +2,40 @@
 
 Welcome to the OMA wiki!
 
-## Additional documentation
-
-- Walkthrough to TreeSE from microbiome perspective? First review resources in other sources, including SE, TreeSE, SCE, OSCA, scater, seurat etc.
-- Rank abundance curve
-- Biclustering
-- Forest plot 
-- Table examples
-- Tipping elements & bimodality
-- Cross-sectional
-- Case-control
-- Intervention
-- Individual
-- Longitudinal time series analysis & simulation (seqtime/microsimR integration)? 
-- Spatial 
-- Prospective 
-- Multi-assay association & integration
-- Forensics / source tracking [ref1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3791591/); [ref2](https://peerj.com/articles/8783/)
-- Networks
-
-## Interactivity
-
-- Interactive tables
-- 3D visualizations
 
 ## Additional functionality
 
 - [OGU support](https://www.biorxiv.org/content/10.1101/2021.04.04.438427v1)
 - Review [microbiome analysis tools for R](https://microsud.github.io/Tools-Microbiome-Analysis/)
 
-## Statistics examples
 
-- Probabilistic PCA 
-- Enhanced probabilistic workflows
-- Multiple testing correction (vs. hierarchical probabilistic testing)
 
-## Misc
+## Probabilistic workflows
 
-- Density plot
-- Volcano plot
-- Horseshoe effects
-- Visualization artefacts (enterotype w/o colors; forced clustering; biased groups etc.) for educational purposes
+- [fido (stray)](https://jsilve24.github.io/fido/index.html) for Bayesian analysis of balances
+- Probabilistic PCA implementation and examples for `miaverse`
+- Multiple testing correction vs. hierarchical probabilistic testing
+
+# New packages to miaverse?
+
+- miaTime: for time series analysis; starting with some real and simulated case data examples
+- miaSim: for time series simulations; starting with `TreeSE` integration for [microsimR](https://github.com/gheysenemma/microsimR)
 
 
 ## Tasks
 
 - Speed comparisons between miaverse & phyloseq: varying data sizes; 1) PCoA; 2) psmelt vs. meltAssay; 3) taxa & tree agglomeration; 4) transformations
-- Probabilistic PCA implementation for `miaverse`
-- `TreeSE` integration for [microsimR](https://github.com/gheysenemma/microsimR)
+
+## Phylogenetic tree support
+
 - [OGU support](https://www.biorxiv.org/content/10.1101/2021.04.04.438427v1)
+- [phylofactor](https://github.com/reptalex/phylofactor); support for phylogenetic factorization based on phILR
+
+
+### Heatmaps
+
+Survey and examples on recommended heatmap/neatmap visualizations.
+
 
 ### Biclustering
 
@@ -67,13 +52,38 @@ Some R packages for biclustering:
 Validation could be done with simulated biclusters as in e.g. [FABIA](https://academic.oup.com/bioinformatics/article/26/12/1520/287036?login=true) as was done in e.g. [Röttjers & Faust (2020)](https://journals.asm.org/doi/full/10.1128/mSystems.00903-19?permanently=true)
 
 
+## Data resources
+
+- [qiitr](https://github.com/yutannihilation/qiitr/issues); add support for data retrieval and analysis from QIITA
+
+
 ## Support for external packages
 
 Several external packages could incorporate `TreeSE` support. Ideally, the support is included in the external packages (by original authors, or through PRs) but in some cases we could add independent support wrappers in miaverse although this is less ideal from the maintenance perspective.
 
-Some central resources to be linked with miaverse (feel free to add more):
+## Additional documentation
 
-- [qiitr](https://github.com/yutannihilation/qiitr/issues); data retrieval and analysis from QIITA
-- [phylofactor](https://github.com/reptalex/phylofactor); support for phylogenetic factorization based on phILR
-- [phyloseq](https://joey711.github.io/phyloseq/); for better cross-linking phyloseq and TreeSE 
+- Walkthrough to TreeSE from microbiome perspective? First review resources in other sources, including SE, TreeSE, SCE, OSCA, scater, seurat etc.
+- Rank abundance curve
+- Forest plot 
+- Table examples
+- Density plot
+- Volcano plot
+- Horseshoe effects
+- Visualization artefacts (enterotype w/o colors; forced clustering; biased groups etc.) for educational purposes
+- Tipping elements & bimodality
+- Cross-sectional
+- Case-control
+- Intervention
+- Individual
+- Longitudinal time series analysis & simulation (seqtime/microsimR integration)? 
+- Spatial 
+- Prospective 
+- Multi-assay association & integration
+- Forensics / source tracking [ref1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3791591/); [ref2](https://peerj.com/articles/8783/)
+- Networks
 
+## Interactivity
+
+- Interactive tables
+- 3D visualizations
