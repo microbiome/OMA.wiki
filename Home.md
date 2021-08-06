@@ -36,7 +36,37 @@ Welcome to the OMA wiki!
 
 ### Heatmaps
 
-Survey and examples on recommended heatmap/neatmap visualizations.
+Survey recommended heatmap/neatmap visualizations.
+
+1) Visualization of community composition:
+
+- The existing plot in [9.1.2](https://microbiome.github.io/OMA/microbiome-community.html#community-composition) should be centered to zero with white colour (symmetric neg and pos limits!) and transformSamples(clr) before transformFeatures(Z). See examples in [microbiome tutorial](https://microbiome.github.io/tutorials/Heatmap.html)
+
+- Add some example/s with [pheatmap](https://davetang.org/muse/2018/05/15/making-a-heatmap-in-r-with-the-pheatmap-package/), including one that indicates row or column side information; consider adding TreeSE support (and how) for this package in miaViz? 
+
+- Add a link to [iheatmapr](https://docs.ropensci.org/iheatmapr/articles/full_vignettes/iheatmapr.html); consider if an example would be useful (or not) in addition to pheatmap examples.
+
+2) Cross-correlating heatmaps: in addition to visualizing community composition (taxa x samples), heatmaps are often used to cross-associate data sets. 
+
+- See [Association Heatmaps in here](https://microbiome.github.io/tutorials/Heatmap.html) for an example. Replicate that example, starting from the TreeSE version of the same data (peerj32) in microbiomeDataSets package (rows and cols do not need to be in same order if difficult) and utilizing the source code in [microbiome::heat](https://github.com/microbiome/microbiome/blob/master/R/heat.R). Then let us consider if we should add TreeSE support to this function and move it to miaViz; or is it better to just provide the raw code example in OMA. The latter might be justified because data set properties can vary a lot. But it would be handy to have a simple function for fast cross-association visualizations..
+
+- Also consider showing example of a symmetric association matrix (e.g. Euclidean similarity matrix between samples in CLR transformed data?)
+
+3) Generic points on heatmaps:
+
+- meltAssay is readily useful to prepare data for ggplot-based heatmaps; is there a need for other tse data converters for pheatmap or some other heatmap packages?
+
+- Are there major differences in speed between different heatmap solutions?
+
+- Check if there are good existing resources for heatmaps on the single cell experiment side (OSCA book?) or other good(!) heatmap packages that would bring added value
+
+- Later: consider adding heatmap example with philr balances, in addition to typical abundance-based heatmaps. First finalize the [philr PR](https://github.com/jsilve24/philr/pull/17), however.
+
+
+4) Add neat & neatsort in miaViz and then also add heatmap examples to OMA using these?
+
+5) Interactive heatmap example with [heatmaply](https://microbiome.github.io/tutorials/Heatmap.html) after we have this on a server?
+
 
 
 ### Biclustering
