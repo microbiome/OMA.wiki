@@ -13,6 +13,7 @@ Welcome to the OMA wiki!
 ## Probabilistic workflows
 
 - [fido (stray)](https://jsilve24.github.io/fido/index.html) for Bayesian analysis of balances
+- Probabilistic topic models / LDA and differential topic analysis from [Holmes & Jeganathan](https://pratheepaj.github.io/diffTop/articles/appendix/09_latent_Dirichlet_allocation.html#input-data-for-lda-1)
 - Probabilistic PCA implementation and examples for `miaverse`
 - Multiple testing correction vs. hierarchical probabilistic testing
 
