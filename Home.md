@@ -27,6 +27,7 @@ Welcome to the OMA wiki!
 
 - Speed comparisons between miaverse & phyloseq: varying data sizes; 1) PCoA; 2) psmelt vs. meltAssay; 3) taxa & tree agglomeration; 4) transformations
 
+
 ## Phylogenetic tree support
 
 - [OGU support](https://www.biorxiv.org/content/10.1101/2021.04.04.438427v1)
@@ -67,6 +68,7 @@ Several external packages could incorporate `TreeSE` support. Ideally, the suppo
 - Walkthrough to TreeSE from microbiome perspective? First review resources in other sources, including SE, TreeSE, SCE, OSCA, scater, seurat etc.
 - Rank abundance curve
 - Forest plot 
+- UpSet plots
 - Table examples
 - Density plot
 - Volcano plot
