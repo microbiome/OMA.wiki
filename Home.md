@@ -25,7 +25,7 @@ Welcome to the OMA wiki!
 
 ## Tasks
 
-- Speed comparisons between miaverse & phyloseq: varying data sizes; 1) PCoA; 2) psmelt vs. meltAssay; 3) taxa & tree agglomeration; 4) transformations
+- Speed comparisons between miaverse & phyloseq: varying data sizes; 1) PCoA; 2) psmelt vs. meltAssay; 3) taxa & tree agglomeration; 4) transformations and carbon footprint evaluation with [Green algorithms](https://pubmed.ncbi.nlm.nih.gov/34194954/)
 
 
 ## Phylogenetic tree support
