@@ -6,7 +6,8 @@ Welcome to the OMA wiki!
 ## Additional functionality
 
 - [OGU support](https://www.biorxiv.org/content/10.1101/2021.04.04.438427v1)
-- Robust centered log-ratio (rclr); this just the clr on non-zero  relabundances
+- Robust centered log-ratio (rclr); this just the clr on non-zero  relabundances (see Pawlowsky-Glahn et al. 2006 Compositional data and their analysis: an introduction)
+
 - Review [microbiome analysis tools for R](https://microsud.github.io/Tools-Microbiome-Analysis/)
 
 
