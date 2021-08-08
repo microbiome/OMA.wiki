@@ -113,10 +113,19 @@ Several external packages could incorporate `TreeSE` support. Ideally, the suppo
 - Individual
 - Longitudinal time series analysis & simulation (seqtime/microsimR integration)? 
 - Spatial 
-- Prospective 
 - Multi-assay association & integration
 - Forensics / source tracking [ref1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3791591/); [ref2](https://peerj.com/articles/8783/)
 - Networks
+
+## Prospective 
+
+Features:
+
+- alpha diversity
+- distance from a group
+- community composition
+
+Relevant R packages: [rms](https://www.rdocumentation.org/packages/rms/versions/6.2-0); [survival]().. etc.
 
 ## Interactivity
 
