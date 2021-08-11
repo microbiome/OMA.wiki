@@ -113,9 +113,16 @@ Several external packages could incorporate `TreeSE` support. Ideally, the suppo
 - Individual
 - Longitudinal time series analysis & simulation (seqtime/microsimR integration)? 
 - Spatial 
-- Multi-assay association & integration
 - Forensics / source tracking [ref1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3791591/); [ref2](https://peerj.com/articles/8783/)
 - Networks
+
+## Multi-assay association & integration
+
+[MOFA](https://biofam.github.io/MOFA2/) a factor analysis model that provides a general framework for the integration of multi-omic data sets in an unsupervised fashion.
+
+Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](https://www.frontiersin.org/articles/10.3389/fgene.2019.00627/full)
+
+
 
 ## Prospective 
 
