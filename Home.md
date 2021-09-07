@@ -101,6 +101,8 @@ Several external packages could incorporate `TreeSE` support. Ideally, the suppo
 - Rank abundance curve
 - Forest plot 
 - UpSet plots
+- Power calculations
+- RDA & other supervised ordination techniques
 - Table examples
 - Density plot
 - Volcano plot
@@ -121,7 +123,6 @@ Several external packages could incorporate `TreeSE` support. Ideally, the suppo
 [MOFA](https://biofam.github.io/MOFA2/) a factor analysis model that provides a general framework for the integration of multi-omic data sets in an unsupervised fashion.
 
 Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](https://www.frontiersin.org/articles/10.3389/fgene.2019.00627/full)
-
 
 
 ## Prospective 
