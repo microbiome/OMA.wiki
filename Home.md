@@ -10,6 +10,9 @@ Welcome to the OMA wiki!
 
 - Review [microbiome analysis tools for R](https://microsud.github.io/Tools-Microbiome-Analysis/)
 
+## Preprocessing
+
+- 16S workflow, for instance inspired by [Callahan et al. 2016](https://f1000research.com/articles/5-1492)
 
 
 ## Probabilistic workflows
