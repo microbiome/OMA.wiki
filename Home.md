@@ -37,7 +37,7 @@ Welcome to the OMA wiki!
 
 - [OGU support](https://www.biorxiv.org/content/10.1101/2021.04.04.438427v1)
 - [phylofactor](https://github.com/reptalex/phylofactor); support for phylogenetic factorization based on phILR
-
+- Using tidytree? Could be processed and visualized via tidytree, treeio, ggtree and ggtreeExtra
 
 ### Heatmaps
 
