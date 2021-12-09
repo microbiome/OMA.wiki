@@ -22,11 +22,6 @@ Welcome to the OMA wiki!
 - Probabilistic PCA implementation and examples for `miaverse`
 - Multiple testing correction vs. hierarchical probabilistic testing
 
-# New packages to miaverse?
-
-- miaTime: for time series analysis; starting with some real and simulated case data examples
-- miaSim: for time series simulations; starting with `TreeSE` integration for [microsimR](https://github.com/gheysenemma/microsimR)
-
 
 ## Tasks
 
