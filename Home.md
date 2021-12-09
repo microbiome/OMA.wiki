@@ -69,20 +69,6 @@ Survey recommended heatmap/neatmap visualizations.
 
 
 
-### Biclustering
-
-Biclustering workflow examples and possibly recommended packages / procedures. Some relevant references include:
-
-- Model-based biclustering for overdispersed count data with application in microbial ecology by [Aubert et al. (2021)](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13582)
-
-Some R packages for biclustering:
-- [biclust](https://github.com/Biclustering/biclust), with [toy example](https://github.com/antagomir/scripts/blob/master/R/biclust.R)
-- [QUBIC](https://github.com/zy26/QUBIC)
-- [rqubic](http://bioconductor.org/packages/release/bioc/html/rqubic.html)
-- [BicARE](https://www.bioconductor.org/packages/2.3/bioc/html/BicARE.html)
-
-Validation could be done with simulated biclusters as in e.g. [FABIA](https://academic.oup.com/bioinformatics/article/26/12/1520/287036?login=true) as was done in e.g. [Röttjers & Faust (2020)](https://journals.asm.org/doi/full/10.1128/mSystems.00903-19?permanently=true)
-
 
 ## Data resources
 
