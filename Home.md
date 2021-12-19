@@ -25,6 +25,7 @@ Welcome to the OMA wiki!
 
 ## Tasks
 
+- Check the book [Statistical Analysis of Microbiome Data with R](https://link.springer.com/book/10.1007/978-981-13-1534-3) by Yinglin XiaJun SunDing-Geng Chen (2018); cite and confirm that key methods are covered by OMA, or omission justified
 - Speed comparisons: carbon footprint evaluation with [Green algorithms](https://pubmed.ncbi.nlm.nih.gov/34194954/)
 
 
