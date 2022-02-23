@@ -66,6 +66,7 @@ Generic points on heatmaps:
 
 Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](https://www.frontiersin.org/articles/10.3389/fgene.2019.00627/full)
 
+[POMS](https://www.biorxiv.org/content/10.1101/2022.02.21.480893v1) for Integrating phylogenetic and functional data in microbiome studies.  Available as an [R package](https://github.com/gavinmdouglas/POMS)
 
 ## Prospective analysis
 
