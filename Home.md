@@ -28,6 +28,8 @@ Welcome to the OMA wiki!
 
 ## Differential abundance
 
+- LinDA
+- songbird
 - More examples on [ratio-based tests](https://arxiv.org/abs/2104.07266)
 - [ANCOM-II](https://doi.org/10.1038/s41467-022-28034-z) not mentioned in OMA examples (ANCOM-BC is but it is not in this review; which one is better..?)
 
