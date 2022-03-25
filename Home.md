@@ -9,6 +9,12 @@ Welcome to the OMA wiki!
 
 - [Optimized Faith's index](): Efficient computation of Faith's phylogenetic diversity with applications in characterizing microbiomes. "Our BSD-licensed implementation of this algorithm is available in the `unifrac` package (via PyPI and bioconda (Grüning et al. 2018)), which has 50,714 total conda downloads and 34,141 conda downloads since the introduction of SFPhD, as of the time of writing (May 13, 2021). The package produces a C/C++ shared library with Python bindings and is additionally linkable by any programming language (https://github.com/biocore/unifrac)."
 
+## Sample size
+
+Sample size calculator for microbiome data would be helpful for many.
+
+- [Ref 1](https://www.springerprofessional.de/en/power-and-sample-size-calculations-for-microbiome-data/16946716)
+- [Ref 2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4514928/)
 
 
 ## Distances and clustering
