@@ -99,6 +99,10 @@ Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](ht
 - SingleCellExperiment & seurat tools
 
 
+## Visualization
+
+- [microViz](https://david-barnett.github.io/microViz/index.html) e.g. PCoA with Aitchison
+
 ## Additional documentation
 
 - Walkthrough to TreeSE from microbiome perspective? First review resources in other sources, including SE, TreeSE, SCE, OSCA, scater, seurat etc.
