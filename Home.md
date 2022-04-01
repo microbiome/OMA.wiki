@@ -26,6 +26,7 @@ Sample size calculator for microbiome data would be helpful for many.
 
 ## Probabilistic workflows
 
+- [alto](https://lasy.github.io/alto/) nested topic models
 - [fido (stray)](https://jsilve24.github.io/fido/index.html) for Bayesian analysis of balances
 - Probabilistic topic models / LDA and differential topic analysis from [Holmes & Jeganathan](https://pratheepaj.github.io/diffTop/articles/appendix/09_latent_Dirichlet_allocation.html#input-data-for-lda-1)
 - Probabilistic PCA implementation and examples for `miaverse`
