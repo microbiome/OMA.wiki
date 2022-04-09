@@ -126,3 +126,10 @@ Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](ht
 - Networks
 - Tipping elements & bimodality
 - Forensics / source tracking [ref1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3791591/); [ref2](https://peerj.com/articles/8783/)
+
+
+# Manuscript
+
+Write the manuscript collaboratively using [Manubot](https://manubot.org/)
+
+
