@@ -104,6 +104,8 @@ Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](ht
 
 - [microViz](https://david-barnett.github.io/microViz/index.html) e.g. PCoA with Aitchison
 
+- Very nice palettes to use [MetBrewer](https://github.com/BlakeRMills/MetBrewer)
+
 ## Additional documentation
 
 - Walkthrough to TreeSE from microbiome perspective? First review resources in other sources, including SE, TreeSE, SCE, OSCA, scater, seurat etc.
