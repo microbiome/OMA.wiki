@@ -104,6 +104,9 @@ Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](ht
 
 - SingleCellExperiment & seurat tools
 
+## Time series
+
+[BiomeHorizon: Visualizing Microbiome Time Series Data in R](https://journals.asm.org/doi/10.1128/msystems.01380-21)
 
 ## Visualization
 
