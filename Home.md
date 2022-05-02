@@ -25,6 +25,9 @@ Sample size calculator for microbiome data would be helpful for many.
 
 [POSTm: Phylogeny-Guided OTU-Specific Association Test for Microbiome Data](https://cran.r-project.org/web/packages/POSTm/index.html) - Implements the Phylogeny-Guided Microbiome OTU-Specific Association Test method, which boosts the testing power by adaptively borrowing information from phylogenetically close OTUs (operational taxonomic units) of the target OTU. This method is built on a kernel machine regression framework and allows for flexible modeling of complex microbiome effects, adjustments for covariates, and can accommodate both continuous and binary outcomes. 
 
+## Embeddings
+
+[GMEmbeddings: An R Package to Apply Embedding Techniques to Microbiome Data](https://www.frontiersin.org/articles/10.3389/fbinf.2022.828703/full?&utm_source=Email_to_authors_&utm_medium=Email&utm_content=T1_11.5e1_author&utm_campaign=Email_publication&field=&journalName=Frontiers_in_Bioinformatics&id=828703)
 
 ## Probabilistic workflows
 
