@@ -1,8 +1,5 @@
 # Roadmap
 
-Welcome to the OMA wiki!
-
-
 ## Additional functionality
 
 - [OGU support](https://www.biorxiv.org/content/10.1101/2021.04.04.438427v1)
@@ -146,6 +143,46 @@ Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](ht
 # Manuscript
 
 Write the manuscript collaboratively using [Manubot](https://manubot.org/)
+
+
+# Training material and additional content
+
+
+## Containers
+
+- Add comparison between TreeSE vs. phyloseq systematically; what are the main differences, what are key similarities, what are the pros & cons of each, how to convert? MAE to bind.
+
+- Speed comparisons?
+
+## Beta diversity
+
+Explain Difference between PLS-DA, (dbRDA), ... [good short explanation](https://sites.ualberta.ca/~ahamann/teaching/graphics/LabRDA.pdf)
+
+## Power calculations
+
+
+## Tree-based methods
+
+- Examples on tree based alpha, beta, diffab (hierarchical tests?)
+
+## Summary slides 
+
+- microbiome workflow 
+- analysis types
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
