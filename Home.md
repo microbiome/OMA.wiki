@@ -172,8 +172,10 @@ Explain Difference between PLS-DA, (dbRDA), ... [good short explanation](https:/
 - microbiome workflow 
 - analysis types
 
+## Packages with useful tools
 
-
+- [btools](https://rdrr.io/github/twbattaglia/btools/)
+- [Tools-Microbiome-Analysis/](https://microsud.github.io/Tools-Microbiome-Analysis/)
 
 
 
