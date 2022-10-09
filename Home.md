@@ -107,6 +107,8 @@ Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](ht
 
 [BiomeHorizon: Visualizing Microbiome Time Series Data in R](https://journals.asm.org/doi/10.1128/msystems.01380-21)
 
+Turnover indices
+
 ## Visualization
 
 - [microViz](https://david-barnett.github.io/microViz/index.html) e.g. PCoA with Aitchison
