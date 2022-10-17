@@ -1,5 +1,11 @@
 # Roadmap
 
+## Comparison points
+
+- [SCpubr-book](https://enblacar.github.io/SCpubr-book/)
+- OSCA
+- MSMB
+
 ## Additional functionality
 
 - [specificity](https://environmentalmicrobiome.biomedcentral.com/articles/10.1186/s40793-022-00426-0?s=03)
