@@ -50,6 +50,10 @@ Sample size calculator for microbiome data would be helpful for many.
 - More examples on [ratio-based tests](https://arxiv.org/abs/2104.07266)
 - [ANCOM-II](https://doi.org/10.1038/s41467-022-28034-z) not mentioned in OMA examples (ANCOM-BC is but it is not in this review; which one is better..?)
 
+## Balances
+
+- CoDaCoRe [tutorial](https://egr95.github.io/R-codacore/inst/misc/guide.html) | [paper](https://academic.oup.com/bioinformatics/article/38/1/157/6366546)
+
 ## Tasks
 
 - Check the book [Statistical Analysis of Microbiome Data with R](https://link.springer.com/book/10.1007/978-981-13-1534-3) by Yinglin XiaJun SunDing-Geng Chen (2018); cite and confirm that key methods are covered by OMA, or omission justified
