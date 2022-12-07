@@ -5,6 +5,7 @@
 - [SCpubr-book](https://enblacar.github.io/SCpubr-book/)
 - OSCA
 - MSMB
+- BiocViews on [microbiome](https://bioconductor.org/packages/release/BiocViews.html#___Microbiome)
 
 ## Additional functionality
 
