@@ -6,6 +6,7 @@
 - OSCA
 - MSMB
 - BiocViews on [microbiome](https://bioconductor.org/packages/release/BiocViews.html#___Microbiome)
+- [rOpenSci development guide](https://devguide.ropensci.org/)
 
 ## Additional functionality
 
