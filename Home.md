@@ -101,6 +101,8 @@ Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](ht
 - Relevant R packages: [rms](https://www.rdocumentation.org/packages/rms/versions/6.2-0); [survival]().. etc.
 
 ## Interactivity
+- iSEE
+- [iSEEde](https://isee.github.io/iSEEde/articles/methods.html) for DA analysis
 
 - Interactive tables
 - 3D visualizations
