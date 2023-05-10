@@ -192,6 +192,11 @@ Explain Difference between PLS-DA, (dbRDA), ... [good short explanation](https:/
 
 ## Packages with useful tools
 
+Go through for useful functionality (supporting SE/SCE):
+
+- [scater]
+- [scuttle]
+- [scran](https://bioconductor.org/packages/devel/bioc/manuals/scran/man/scran.pdf)
 - [btools](https://rdrr.io/github/twbattaglia/btools/)
 - [Tools-Microbiome-Analysis/](https://microsud.github.io/Tools-Microbiome-Analysis/)
 
