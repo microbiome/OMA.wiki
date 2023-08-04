@@ -117,6 +117,8 @@ Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](ht
 
 - [tidySummarizedExperiment](https://www.bioconductor.org/packages/release/bioc/vignettes/tidySummarizedExperiment/inst/doc/introduction.html) potential for OMA examples
 
+- [tidy single cell and transT](https://tidybiology.github.io/tidyomicsWorkshopBioc2023/articles/tidyGenomicsTranscriptomics.html)
+
 - SingleCellExperiment & seurat tools
 
 ## Time series
