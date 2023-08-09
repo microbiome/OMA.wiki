@@ -204,6 +204,9 @@ Go through for useful functionality (supporting SE/SCE):
 
 
 
+## Alpha indices
+
+- [Coverage](https://search.r-project.org/CRAN/refmans/entropart/html/Coverage.html) and especially [Good's coverage](https://rdrr.io/github/antonioggsousa/micrUBIfuns/man/good_coverage.html); these are simple to implement from scratch 
 
 
 
