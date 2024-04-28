@@ -1,5 +1,9 @@
 # Roadmap
 
+## External resources
+
+- Tomaz Bastiaanssen microbiome tutorials & packages provide good references for standard methods.
+
 ## Comparison points
 
 - [SCpubr-book](https://enblacar.github.io/SCpubr-book/)
