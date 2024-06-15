@@ -101,6 +101,7 @@ Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](ht
 
 ## Prospective analysis
 
+- https://www.emilyzabor.com/tutorials/survival_analysis_in_r_tutorial.html#Part_1:_Introduction_to_Survival_Analysis
 - alpha diversity
 - distance from a group
 - community composition
