@@ -26,10 +26,13 @@
 
 Sample size calculator for microbiome data would be helpful for many.
 
+- mPower by Lu Yang is now in the making 
+
 - [Ref 1](https://www.springerprofessional.de/en/power-and-sample-size-calculations-for-microbiome-data/16946716)
 - [Ref 2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4514928/)
 
 - Multiple testing post-hoc correction for PERMANOVA, examples (CR): `mctoolsr::calc_pairwise_permanovas`
+
 
 
 ## Distances and clustering
