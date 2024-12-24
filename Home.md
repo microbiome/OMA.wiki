@@ -15,6 +15,7 @@
 ## Additional functionality
 
 - [microsud packages](https://microsud.github.io/sudarshanshetty.io/software.html)
+- [microeco](https://chiliubio.github.io/microeco/)
 
 - [specificity](https://environmentalmicrobiome.biomedcentral.com/articles/10.1186/s40793-022-00426-0?s=03)
 
