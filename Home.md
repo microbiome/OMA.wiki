@@ -134,6 +134,7 @@ Sankaran & Holmes (2019) [Multitable Methods for Microbiome Data Integration](ht
 
 [BiomeHorizon: Visualizing Microbiome Time Series Data in R](https://journals.asm.org/doi/10.1128/msystems.01380-21)
 [biomehorizon pkg](https://github.com/blekhmanlab/biomehorizon/)
+[biomehorizon user guide](https://blekhmanlab.github.io/biomehorizon/)
 
 Turnover indices
 
