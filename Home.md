@@ -1,5 +1,11 @@
 # Roadmap
 
+## Contents to add
+
+- (Probabilistic?) mixed effects model examples in the DAA section?
+- Catboost
+
+
 ## External resources
 
 - Tomaz Bastiaanssen microbiome tutorials & packages provide good references for standard methods.
