@@ -201,7 +201,7 @@ Write the manuscript collaboratively using [Manubot](https://manubot.org/)
 
 ## Beta diversity
 
-Explain Difference between PLS-DA, (dbRDA), ... [good short explanation](https://sites.ualberta.ca/~ahamann/teaching/graphics/LabRDA.pdf)
+Explain Difference between PLS-DA, (dbRDA), ... [good short explanation](https://sites.ualberta.ca/~ahamann/teaching/graphics/LabRDA.pdf) and considering adding support for PLS-DA (from mixOmics for instance)
 
 ## Power calculations
 
