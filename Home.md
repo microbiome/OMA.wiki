@@ -5,11 +5,6 @@
 - (Probabilistic?) mixed effects model examples in the DAA section?
 - Catboost
 
-
-## External resources
-
-- Tomaz Bastiaanssen microbiome tutorials & packages provide good references for standard methods.
-
 ## Enrichment analyses
 
 - [BugSigDB](https://www.nature.com/articles/s41587-023-01872-y) and related R packages [bugsigdbr](https://bioconductor.org/packages/release/bioc/html/bugsigdbr.html) and [BugSigDBStats](https://waldronlab.io/BugSigDBStats)
