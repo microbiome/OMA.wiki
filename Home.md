@@ -21,6 +21,7 @@ the original issue.
   - [Machine learning](#machine-learning)
   - [Quantitative microbiome profiling](#quantitative-microbiome-profiling)
   - [Visualization](#visualization)
+  - [Resistome](#resistome)
   - [Study designs and other topics](#study-designs-and-other-topics)
 - [Tools to review](#tools-to-review)
 - [Support in external packages](#support-in-external-packages)
@@ -204,6 +205,12 @@ includes species-level QMP profiles and covariates of general interest
 - Interactive heatmap example with
   [heatmaply](https://microbiome.github.io/tutorials/Heatmap.html) after we
   have this on a server?
+
+## Resistome
+
+- Resistome analysis examples, for instance with the
+  [Lee2023](https://github.com/microbiome/data/tree/main/Lee2023) data set
+  (moved from [#924](https://github.com/microbiome/OMA/issues/924)).
 
 ## Study designs and other topics
 
