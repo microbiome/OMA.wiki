@@ -4,6 +4,16 @@
 
 - (Probabilistic?) mixed effects model examples in the DAA section?
 - Catboost
+- Quantitative microbiome profiling (QMP) section, based on the QMP data of
+  [Tito et al. (2024)](https://www.nature.com/articles/s41591-024-02963-2)
+  (moved from [#470](https://github.com/microbiome/OMA/issues/470)). The data
+  includes species-level QMP profiles and covariates of general interest
+  (e.g. calprotectin, moisture).
+  - [x] Example data as TreeSE: available in mia as
+    [`Tito2024QMP`](https://github.com/microbiome/mia/blob/devel/data/Tito2024QMP.rda)
+    (minimal version, without tree)
+  - [ ] Replicate some of the results of the publication for validation
+  - [ ] Add a section on QMP analyses in OMA
 
 ## Enrichment analyses
 
