@@ -110,6 +110,24 @@ the original issue.
 - [POMS](https://www.biorxiv.org/content/10.1101/2022.02.21.480893v1) for
   integrating phylogenetic and functional data in microbiome studies
   ([R package](https://github.com/gavinmdouglas/POMS)).
+- [SOFA](https://tcapraz.github.io/SOFA) (Semi-supervised Omics Factor
+  Analysis; Capraz, Vöhringer & Huber,
+  [Nature Communications](https://www.huber.embl.de/pub/pdf/s41467-026-74694-6.pdf);
+  preprint [doi:10.1101/2024.10.10.617527](https://doi.org/10.1101/2024.10.10.617527)).
+  Extends MOFA-type factor analysis: some factors are guided by known
+  sample-level covariates and the rest are learned freely. Python package
+  [`biosofa`](https://pypi.org/project/biosofa); vignette data as MuData
+  (`.h5mu`) on [Zenodo](https://zenodo.org/records/14761127)
+  (moved from [#1010](https://github.com/microbiome/OMA/issues/1010)). To check:
+  - Is there an R/Bioconductor interface, or plans for one? A quick search
+    found only the Python package.
+  - Can SOFA take data from `SummarizedExperiment` / `MultiAssayExperiment`,
+    for example via MuData (the `MuData` Bioconductor package reads and writes
+    `.h5mu` from MAE) or via `basilisk`/`reticulate`, as MOFA2 is used in the
+    book?
+  - If feasible, add a SOFA example to the multi-omics chapter next to MOFA
+    (e.g. with the HintikkaXO data), and/or contact the authors about SE/MAE
+    support.
 
 ## Time series
 
