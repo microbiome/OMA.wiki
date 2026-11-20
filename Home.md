@@ -42,6 +42,20 @@ the original issue.
 - Walkthrough to TreeSE from the microbiome perspective? First review the
   resources in other sources, including SE, TreeSE, SCE, OSCA, scater and
   Seurat.
+- Paired metagenome-metabolome demo data: prepare TreeSE/MAE data sets, or
+  getter functions, from the
+  [curated gut microbiome-metabolome data resource](https://github.com/borenstein-lab/microbiome-metabolome-curated-data)
+  (Borenstein lab; MIT licence). It has 14 human faecal data sets (about 2,900
+  samples) with shotgun or 16S profiles and metabolite levels, e.g.
+  FRANZOSA-IBD-2019, YACHIDA-CRC-2019 and iHMP-IBDMDB-2019. Each data set is
+  stored as tables (`metadata`, `genera` and, for shotgun data, `species`,
+  with read counts available; `mtb` and `mtb.map` with KEGG/HMDB IDs) in
+  `.tsv` and `.RData` under
+  [`data/processed_data`](https://github.com/borenstein-lab/microbiome-metabolome-curated-data/tree/main/data/processed_data).
+  This could give ready-made examples for the multi-omics chapter (one MAE
+  per study, with microbiome and metabolome experiments) and for cross-study
+  comparisons. Note the resource's caveats on comparing metabolomics across
+  platforms.
 
 ## Alpha diversity
 
