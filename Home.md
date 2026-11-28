@@ -84,6 +84,19 @@ the original issue.
 
 - [GMEmbeddings](https://www.frontiersin.org/articles/10.3389/fbinf.2022.828703/full):
   an R package to apply embedding techniques to microbiome data.
+- [FloDR](https://arxiv.org/abs/2607.26278) (Baraka & Probst, 2026;
+  [code](https://github.com/daenuprobst/flodr), Python): an invertible
+  dimensionality reduction based on a normalising flow, as an alternative to
+  PCA, MDS, t-SNE and UMAP. It plots the first two output coordinates but
+  keeps the rest, so the map has an exact inverse and density. These give
+  diagnostics of what the 2D embedding hides (how much of the input is
+  undetermined at each position, and how much group information is lost),
+  checked on held-out data. Benchmarked on single-cell and other data, not on
+  microbiome data. To check:
+  - Does it work on microbiome data, e.g. after CLR transformation, compared
+    with the PCA/PCoA/UMAP examples in the book?
+  - Is an R interface feasible (e.g. via `basilisk`/`reticulate`), so that
+    the embedding could be stored with `reducedDim()`?
 
 ## Differential abundance
 
